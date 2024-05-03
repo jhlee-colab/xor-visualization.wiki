@@ -1,5 +1,5 @@
 # surface_plot
-> ### <span style="color:green"> **xor.surface_plot(model, fname=None, title='The output surface of XOR model', cmap='RdBu', alpha=0.9)** </span>
+> ### **xor.surface_plot(model, fname=None, title='The output surface of XOR model', cmap='RdBu', alpha=0.9)**
 > 
 
 ### parameters
@@ -16,3 +16,4 @@
 # xor_model: nn.Module fitted by XOR dataset
 surface_plot(xor_model, fname='xor_output.png', title='The output surface for XOR', cmap='coolwarm', alpha=0.8)
 ```
+![xor_output](https://github.com/jhlee-colab/xor-visualization/assets/158408101/a55bb301-6513-4503-bbd6-7034e811e42d)
